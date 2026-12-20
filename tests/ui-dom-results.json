@@ -1,0 +1,65 @@
+{
+  "environment": "happy-dom functional UI; no graphical rendering or service worker browser execution",
+  "results": [
+    {
+      "name": "Legacy v1 data migrates without changing units, waist data or saved 30-minute program",
+      "status": "passed"
+    },
+    {
+      "name": "Weight is stored per exercise, and new exercises do not inherit the legacy 14 kg",
+      "status": "passed"
+    },
+    {
+      "name": "All three program buttons are present and selectable",
+      "status": "passed"
+    },
+    {
+      "name": "Library presents fourteen exercise cards with technique and illustration paths",
+      "status": "passed"
+    },
+    {
+      "name": "Adding five minutes and two exercises creates one 15-minute session without double counting",
+      "status": "passed"
+    },
+    {
+      "name": "Editing five extra minutes to seven replaces the entry and produces 17 minutes",
+      "status": "passed"
+    },
+    {
+      "name": "Reload preserves the edited total and a single workout",
+      "status": "passed"
+    },
+    {
+      "name": "Ten-minute timer excludes manual pause and finish-form time",
+      "status": "passed"
+    },
+    {
+      "name": "Failed storage keeps entered extra minutes and notes open, and retry saves once",
+      "status": "passed"
+    },
+    {
+      "name": "Negative extra time is rejected; exercise-only extras preserve unknown time without inventing minutes",
+      "status": "passed"
+    },
+    {
+      "name": "Version1 JSON backup imports through the file-input UI with history, measurements and custom30 preset",
+      "status": "passed"
+    },
+    {
+      "name": "Changing an exercise after five seconds retains elapsed work and does not lengthen the10-minute plan",
+      "status": "passed"
+    },
+    {
+      "name": "Legacy custom program remains runnable, with a typed repetition count preserved through pause",
+      "status": "passed"
+    },
+    {
+      "name": "Editing a note preserves a fractional5.25-minute duration without rounding to5.3",
+      "status": "passed"
+    },
+    {
+      "name": "Malformed backup is rejected without replacing the existing workout and extras",
+      "status": "passed"
+    }
+  ]
+}

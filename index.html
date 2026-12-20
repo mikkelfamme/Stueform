@@ -4,24 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0a121a">
-  <meta name="description" content="Din private og fleksible hjemmetræning. Kropsvægt og kettlebell. Ingen faste træningsdage.">
+  <meta name="description" content="Kettlebelltræning på 10, 15 eller 20 minutter. Illustrationer, egne pas og ekstra træning. Dine data gemmes på din enhed.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="StueForm">
   <link rel="icon" href="./assets/icon-192.png" type="image/png">
   <link rel="apple-touch-icon" href="./assets/icon-192.png">
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="stylesheet" href="./styles.css?v=1.2">
+  <link rel="stylesheet" href="./styles.css?v=1.3">
   <title>StueForm – træn når du har tid</title>
 </head>
 <body>
   <div class="app-shell">
     <header id="site-header" class="site-header"></header>
-    <main id="app" class="app-main" aria-live="polite"></main>
+    <div id="storage-status" role="alert" hidden></div>
+    <main id="app" class="app-main"></main>
     <nav id="bottom-nav" class="bottom-nav" aria-label="Hovednavigation"></nav>
   </div>
   <dialog id="exercise-dialog" class="exercise-dialog"></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js?v=1.2" defer></script>
+  <script src="./exercises.js?v=1.3" defer></script>
+  <script src="./core.js?v=1.3" defer></script>
+  <script src="./icons.js?v=1.3" defer></script>
+  <script src="./app.js?v=1.3" defer></script>
 </body>
 </html>

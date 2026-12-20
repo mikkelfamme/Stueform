@@ -1,0 +1,345 @@
+/* StueForm 1.3 – øvelser og danske teknikvejledninger. */
+(function (root, factory) {
+  'use strict';
+  const exercises = factory();
+  if (typeof module === 'object' && module.exports) module.exports = exercises;
+  root.STUEFORM_EXERCISES = exercises;
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+  return [
+  {
+    "id": "deadlift",
+    "name": "Kettlebell deadlift",
+    "category": "kettlebell",
+    "mode": "reps",
+    "default": 12,
+    "step": 2,
+    "muscles": "Baller · baglår · core",
+    "difficulty": "Begyndervenlig",
+    "short": "Lær hoftebevægelsen, før du prøver swings.",
+    "instructions": [
+      "Stil kettlebellen mellem fødderne med god afstand til møbler.",
+      "Skub hofterne bagud med let bøjede knæ, og hold ryggen neutral.",
+      "Tag fat i håndtaget, spænd let i maven og pres gulvet væk.",
+      "Stå oprejst ved at strække hoften; sænk vægten kontrolleret."
+    ],
+    "caution": "Vælg en vægt, du kan løfte kontrolleret. Øv hoftebevægelsen uden vægt, hvis teknikken er usikker.",
+    "tip": "Tænk: hofterne bagud – ikke ryggen forover.",
+    "alternative": "swing",
+    "image": "assets/deadlift.webp",
+    "guide": "assets/deadlift-guide.webp",
+    "equipment": "kettlebell"
+  },
+  {
+    "id": "swing",
+    "name": "Kettlebell swings",
+    "category": "kettlebell",
+    "mode": "reps",
+    "default": 12,
+    "step": 2,
+    "muscles": "Baller · baglår · core · kondition",
+    "difficulty": "Øvet teknik",
+    "short": "Eksplosivt hoftestræk og høj puls.",
+    "instructions": [
+      "Start kun med swings, hvis du mestrer kettlebell deadlift og har plads omkring dig.",
+      "Stil dig med fødderne lidt bredere end hoftebredde. Skub hoften bagud med ryggen neutral.",
+      "Lad vægten svinge bagud mellem benene, og stræk hofterne eksplosivt.",
+      "Armene styrer vægten; de trækker den ikke op. Lad vægten falde naturligt."
+    ],
+    "caution": "Vælg deadlift, hvis du er usikker på svingteknikken eller mangler plads. Stop, hvis bevægelsen giver smerter.",
+    "tip": "Kraften kommer fra hoften, ikke skuldre eller lænd.",
+    "alternative": "deadlift",
+    "image": "assets/swing.webp",
+    "guide": "assets/swing-guide.webp",
+    "equipment": "kettlebell"
+  },
+  {
+    "id": "squat",
+    "name": "Goblet squat",
+    "category": "kettlebell",
+    "mode": "reps",
+    "default": 10,
+    "step": 2,
+    "muscles": "Lår · baller · core",
+    "difficulty": "Alle niveauer",
+    "short": "Styrker de store muskelgrupper i benene.",
+    "instructions": [
+      "Hold kettlebellen tæt ved brystet med begge hænder.",
+      "Stå stabilt, bøj hofter og knæ, og sænk dig kontrolleret.",
+      "Hold brystet åbent og fødderne i gulvet.",
+      "Pres tilbage til stående uden at låse knæene hårdt."
+    ],
+    "caution": "Vælg en lettere kettlebell, eller udfør øvelsen uden vægt, hvis du ikke kan bevare kontrollen.",
+    "tip": "Gå kun så dybt, som du kan med kontrol.",
+    "alternative": "deadlift",
+    "image": "assets/squat.webp",
+    "guide": "assets/squat-guide.webp",
+    "equipment": "kettlebell"
+  },
+  {
+    "id": "row",
+    "name": "Kettlebell row",
+    "category": "kettlebell",
+    "mode": "reps",
+    "default": 10,
+    "step": 2,
+    "perSide": true,
+    "muscles": "Ryg · arme · core",
+    "difficulty": "Alle niveauer",
+    "short": "Rygtræning, der balancerer dine presøvelser.",
+    "instructions": [
+      "Støt den frie hånd på en solid, stabil overflade, eller stå i en kontrolleret bred stilling.",
+      "Bøj let frem fra hoften og hold ryggen neutral.",
+      "Træk kettlebellen op mod hoften, uden at overkroppen drejer.",
+      "Sænk kontrolleret. Arbejd lige længe eller tag samme antal gentagelser med den anden arm."
+    ],
+    "caution": "Brug aldrig en ustabil stol eller et løst møbel som støtte.",
+    "tip": "Hold albuen tæt ved kroppen.",
+    "alternative": "deadlift",
+    "image": "assets/row.webp",
+    "guide": "assets/row-guide.webp",
+    "equipment": "kettlebell"
+  },
+  {
+    "id": "pushup",
+    "name": "Armbøjninger",
+    "category": "kropsvaegt",
+    "mode": "reps",
+    "default": 8,
+    "step": 2,
+    "muscles": "Bryst · skuldre · triceps · core",
+    "difficulty": "Kan tilpasses",
+    "short": "Kropsvægt til presstyrke og stabilitet.",
+    "instructions": [
+      "Placer hænderne lidt bredere end skuldrene på gulvet.",
+      "Spænd maven, og hold kroppen i en lige linje.",
+      "Sænk brystet kontrolleret mod gulvet.",
+      "Pres op igen. Brug en stabil forhøjning for en lettere version."
+    ],
+    "caution": "Har du håndledsgener, så brug en komfortabel variant, eller spring øvelsen over.",
+    "tip": "Hellere 5 flotte end 15 med svaj i ryggen.",
+    "alternative": "planktap",
+    "image": "assets/pushup.webp",
+    "guide": "assets/pushup-guide.webp",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "climber",
+    "name": "Mountain climbers",
+    "category": "kondition",
+    "mode": "seconds",
+    "default": 30,
+    "step": 5,
+    "muscles": "Kondition · core · skuldre",
+    "difficulty": "Kan tilpasses",
+    "short": "Pulstræning uden ekstra udstyr.",
+    "instructions": [
+      "Start i høj planke med hænderne under skuldrene.",
+      "Hold hoften rolig og spænd maven.",
+      "Før skiftevis knæene frem mod brystet i et kontrolleret tempo.",
+      "Øg kun hastigheden, hvis du kan bevare teknikken."
+    ],
+    "caution": "Ved håndleds- eller knægener kan du vælge en rolig stående march på stedet i samme tidsrum.",
+    "tip": "Kontrollerede bevægelser er bedre end at springe rundt.",
+    "alternative": "deadbug",
+    "image": "assets/climber.webp",
+    "guide": "assets/climber-guide.webp",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "deadbug",
+    "name": "Dead bug",
+    "category": "core",
+    "mode": "reps",
+    "default": 8,
+    "step": 2,
+    "perSide": true,
+    "muscles": "Dyb core · mavestabilitet",
+    "difficulty": "Begyndervenlig",
+    "short": "Træn mavens stabilitet uden tunge mavebøjninger.",
+    "instructions": [
+      "Læg dig på ryggen med armene op og hofter/knæ i 90 grader.",
+      "Hold lænden rolig og i en behagelig position.",
+      "Stræk langsomt modsatte arm og ben væk fra kroppen.",
+      "Vend tilbage og skift side uden at miste kontrollen."
+    ],
+    "caution": "Forkort bevægelsen, hvis du får svaj eller ubehag i lænden.",
+    "tip": "Langsomt tempo er hele pointen.",
+    "alternative": "planktap",
+    "image": "assets/deadbug.webp",
+    "guide": "assets/deadbug-guide.webp",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "planktap",
+    "name": "Planke med skuldertap",
+    "category": "core",
+    "mode": "reps",
+    "default": 10,
+    "step": 2,
+    "perSide": true,
+    "muscles": "Core · skuldre · stabilitet",
+    "difficulty": "Mellem",
+    "short": "Stabilitet og kontrol med egen kropsvægt.",
+    "instructions": [
+      "Stil dig i høj planke med fødderne lidt bredere.",
+      "Spænd maven og balderne, så hoften er rolig.",
+      "Løft én hånd, og berør den modsatte skulder.",
+      "Sæt hånden ned og skift side uden at rotere hoften."
+    ],
+    "caution": "Ved håndledsgener kan dead bug være et bedre valg.",
+    "tip": "Hold hoften så stille som muligt.",
+    "alternative": "deadbug",
+    "image": "assets/planktap.png",
+    "guide": "assets/planktap.png",
+    "equipment": "bodyweight"
+  },
+  {
+    "id": "reversecrunch",
+    "name": "Reverse crunch",
+    "category": "core",
+    "equipment": "bodyweight",
+    "mode": "reps",
+    "default": 10,
+    "step": 2,
+    "muscles": "Mave · kontrol af bækken",
+    "difficulty": "Kan tilpasses",
+    "short": "En kontrolleret maveøvelse med bøjede knæ.",
+    "instructions": [
+      "Læg dig på ryggen med armene langs siden og bøjede knæ. Løft fødderne fra gulvet.",
+      "Før knæene roligt mod kroppen, og rul bækkenet en lille smule op fra underlaget.",
+      "Undgå at svinge benene eller kaste knæene ind mod ansigtet.",
+      "Sænk bækkenet kontrolleret, og vend tilbage til start. Pust ud, når bækkenet løftes."
+    ],
+    "caution": "Hold bevægelsen lille. Vælg dead bug eller kortere bevægeudslag, hvis du mister kontrol eller får ubehag.",
+    "tip": "Tænk et lille bækkenløft – ikke et stort bensving.",
+    "alternative": "deadbug",
+    "source": "https://www.facebook.com/reel/2346480816138711",
+    "image": "assets/reversecrunch.png",
+    "guide": "assets/reversecrunch.png"
+  },
+  {
+    "id": "suitcasecrunch",
+    "name": "Suitcase crunch",
+    "category": "core",
+    "equipment": "bodyweight",
+    "mode": "reps",
+    "default": 10,
+    "step": 2,
+    "muscles": "Mave · hoftebøjere",
+    "difficulty": "Mellem",
+    "short": "Siddende maveøvelse med knæene ind og benene ud.",
+    "instructions": [
+      "Sæt dig på underlaget, læn overkroppen let tilbage, og støt hænderne ved siden af eller lidt bag hofterne.",
+      "Løft fødderne, og før knæene ind mod kroppen i en rolig bevægelse.",
+      "Stræk benene delvist frem uden at falde sammen i overkroppen.",
+      "Før knæene ind igen. Tilpas strækket, så du kan bevare kontrol hele vejen."
+    ],
+    "caution": "Du behøver ikke strække benene helt. Vælg dead bug, hvis stillingen giver ubehag i ryg eller hofter.",
+    "tip": "Hænderne støtter; benene skal ikke kastes frem og tilbage.",
+    "alternative": "deadbug",
+    "source": "https://www.facebook.com/reel/2346480816138711",
+    "image": "assets/suitcasecrunch.png",
+    "guide": "assets/suitcasecrunch.png"
+  },
+  {
+    "id": "suitcasesquat",
+    "name": "Suitcase squat",
+    "category": "kettlebell",
+    "equipment": "kettlebell",
+    "mode": "reps",
+    "default": 8,
+    "step": 2,
+    "perSide": true,
+    "muscles": "Lår · baller · core · greb",
+    "difficulty": "Mellem",
+    "short": "Squat med én kettlebell hængende langs siden.",
+    "instructions": [
+      "Stå stabilt med kettlebellen i den ene hånd langs ydersiden af benet.",
+      "Hold skuldrene rolige og overkroppen centreret, mens du bøjer hofter og knæ.",
+      "Sænk dig så langt, som du kan med kontrol, og rejs dig roligt igen.",
+      "Sæt vægten sikkert ned før håndskift. Lav samme antal gentagelser eller samme arbejdstid på begge sider."
+    ],
+    "caution": "Lad ikke vægten trække dig skævt. Vælg lettere vægt eller goblet squat, hvis du hælder tydeligt til siden.",
+    "tip": "En side ad gangen – begge sider skal med.",
+    "alternative": "squat",
+    "source": "https://www.facebook.com/reel/1679153587186727",
+    "image": "assets/suitcasesquat.png",
+    "guide": "assets/suitcasesquat.png"
+  },
+  {
+    "id": "aroundworld",
+    "name": "Around the world",
+    "category": "kettlebell",
+    "equipment": "kettlebell",
+    "mode": "reps",
+    "default": 8,
+    "step": 2,
+    "muscles": "Greb · arme · kropskontrol",
+    "difficulty": "Kan tilpasses",
+    "short": "Før kettlebellen roligt rundt om kroppen ved hofterne.",
+    "instructions": [
+      "Stå oprejst med lidt afstand mellem fødderne og en let kettlebell foran kroppen.",
+      "Før kettlebellen rundt ved hofterne, og giv den roligt fra den ene hånd til den anden bag kroppen.",
+      "Før vægten frem igen, og skift hånd foran kroppen. Hold overkroppen rolig.",
+      "En hel omgang tæller som én gentagelse. Lav lige mange omgange i hver retning."
+    ],
+    "caution": "Brug en vægt, du har et sikkert greb om. Hold god afstand til møbler; øvelsen omfatter ingen kast eller bevægelse over hovedet.",
+    "tip": "Små, rolige bevægelser omkring hofterne.",
+    "alternative": "deadlift",
+    "countLabel": "hele cirkler i alt",
+    "source": "https://www.facebook.com/reel/1679153587186727",
+    "image": "assets/aroundworld.png",
+    "guide": "assets/aroundworld.png"
+  },
+  {
+    "id": "hammercurl",
+    "name": "Cross-body hammer curl",
+    "category": "kettlebell",
+    "equipment": "kettlebell",
+    "mode": "reps",
+    "default": 8,
+    "step": 2,
+    "perSide": true,
+    "muscles": "Forside af overarm · underarm · greb",
+    "difficulty": "Kan tilpasses",
+    "short": "Enarmscurl på tværs af kroppen med en passende kettlebell.",
+    "instructions": [
+      "Stå stabilt, og hold en let kettlebell i den ene hånd med et sikkert, neutralt greb.",
+      "Hold overarmen tæt ved kroppen, og bøj albuen, så hånden føres op mod den modsatte side af brystet.",
+      "Sænk langsomt tilbage uden at svinge kroppen eller vippe håndleddet.",
+      "Skift arm efter sættet. Brug samme antal gentagelser eller samme arbejdstid på begge sider."
+    ],
+    "caution": "En kettlebell, der passer til deadlift, kan være for tung her. Vælg en vægt, du kan løfte uden at svinge.",
+    "tip": "Albuen bøjer; kroppen hjælper ikke med et ryk.",
+    "alternative": "row",
+    "source": "https://www.facebook.com/reel/1614697020343891",
+    "image": "assets/hammercurl.png",
+    "guide": "assets/hammercurl.png"
+  },
+  {
+    "id": "triceps",
+    "name": "Stående triceps extension",
+    "category": "kettlebell",
+    "equipment": "kettlebell",
+    "mode": "reps",
+    "default": 8,
+    "step": 2,
+    "muscles": "Bagside af overarm",
+    "difficulty": "Mellem",
+    "short": "Kontrolleret albuestræk med en let kettlebell.",
+    "instructions": [
+      "Stå stabilt, og før en let kettlebell sikkert op over hovedet med begge hænder.",
+      "Hold overarmene nogenlunde stille, og bøj albuerne, så vægten sænkes roligt bag hovedet.",
+      "Stræk albuerne kontrolleret igen uden at svaje i ryggen eller presse bevægelsen.",
+      "Brug et behageligt bevægeudslag, og sæt vægten sikkert ned efter sættet."
+    ],
+    "caution": "Brug kun en vægt, du kan holde sikkert over hovedet. Vælg en anden øvelse, hvis stillingen giver ubehag i skuldre eller albuer.",
+    "tip": "Bevægelsen sker i albuerne; overarmene holdes rolige.",
+    "alternative": "pushup",
+    "source": "https://www.facebook.com/reel/1614697020343891",
+    "image": "assets/triceps.png",
+    "guide": "assets/triceps.png"
+  }
+];
+});

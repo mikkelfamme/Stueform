@@ -1,0 +1,27 @@
+/* Shared StueForm interface icons. */
+globalThis.STUEFORM_ICONS = {
+  dumbbell:'<path d="m6.5 6.5 11 11M21 21l-2-2m-13-13L4 4m11.5 4.5 2-2 2 2-2 2m-9 9-2 2-2-2 2-2m9.5-9.5-2-2 2-2 2 2-2 2m-9 9-2 2 2 2 2-2"/>',
+  home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',
+  bolt:'<path d="m13 2-9 12h7l-1 8 10-12h-7z"/>',
+  book:'<path d="M3 19V5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v16H5a2 2 0 0 1-2-2Zm9 2V5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2z"/>',
+  chart:'<path d="M4 20V10m6 10V4m6 16v-7m4 7V7"/>',
+  settings:'<path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z"/><path d="m19.4 15 .1.1 1.4 1.1-1.5 2.6-1.8-.6-.1.1-1.7 1-.3 1.9h-3l-.3-1.9a8 8 0 0 1-1.8-1l-1.8.6-1.5-2.6 1.4-1.2a8 8 0 0 1 0-2.1l-1.4-1.2 1.5-2.6 1.8.6a8 8 0 0 1 1.8-1L12.5 7h3l.3 1.9 1.8 1 1.8-.6 1.5 2.6-1.4 1.2a8 8 0 0 1-.1 2Z" transform="translate(-2 -2)"/>',
+  arrow:'<path d="M5 12h14m-6-6 6 6-6 6"/>',
+  check:'<path d="m4 12 5 5L20 6"/>',
+  info:'<circle cx="12" cy="12" r="9"/><path d="M12 10v6m0-9h.01"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  play:'<path d="m8 5 11 7-11 7z"/>',
+  pause:'<path d="M9 5v14m6-14v14"/>',
+  close:'<path d="M5 5 19 19M19 5 5 19"/>',
+  lock:'<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>',
+  download:'<path d="M12 3v12m-4-4 4 4 4-4M4 18v3h16v-3"/>',
+  upload:'<path d="M12 17V4m-4 4 4-4 4 4M4 17v4h16v-4"/>',
+  trend:'<path d="m3 17 6-6 4 4 8-9m-6 0h6v6"/>',
+  repeat:'<path d="M19 7H7a4 4 0 0 0-4 4v2m0-6 4-4 4 4M5 17h12a4 4 0 0 0 4-4v-2m0 6-4 4-4-4"/>',
+  trash:'<path d="M4 7h16M10 3h4m-8 4 1 14h10l1-14M10 11v6m4-6v6"/>',
+  eye:'<path d="M2 12S6 5 12 5s10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/>',
+  swap:'<path d="M3 8h18m-5-5 5 5-5 5M21 16H3m5-5-5 5 5 5"/>',
+  calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/>',
+  save:'<path d="M4 3h14l3 3v15H3V3zm2 0v7h11V3M7 21v-8h10v8"/>',
+  chevron:'<path d="m9 6 6 6-6 6"/>'
+};
